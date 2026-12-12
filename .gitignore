@@ -1,0 +1,25 @@
+# Secrets — never commit real API keys or tokens.
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Managed Deep Agent build output.
+.mda/
+
+# Legacy Harbor env scripts and run output stay local.
+evals/harbor-env.sh
+evals/harbor-jobs/
+
+# Dependencies.
+node_modules/
+
+# OS / editor junk.
+.DS_Store
+Thumbs.db
+desktop.ini
